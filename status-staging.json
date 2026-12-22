@@ -1,8 +1,8 @@
 {
   "active": true,
   "severity": "maintenance",
-  "title": "Christmas and New Year's Day Notice No Payments Processed.",
-  "message": "Friday, December 25th and Friday, January 1st are federal banking holidays and payments will not be processed those days. Please plan accordingly.",
+  "title": "No payments on Christmas and New Year’s Day",
+  "message": "Banks are closed Friday, Dec 25 and Friday, Jan 1, so payments won’t process on either day. Please plan accordingly.",
   "showSupport": false,
-  "updatedAt": "2026-12-22T16:58:30Z"
+  "updatedAt": "2026-12-22T17:30:17Z"
 }
